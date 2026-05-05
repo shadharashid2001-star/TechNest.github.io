@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="eng">
+    <head>
+        <meta charest="UTF-8">
+        <meta name="viewport" content="width=device, initial-scale=1.0">
+        <title>campusKit | Content Us</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header class="site-header">
+            <div class="logo-area">
+                <img src="images/logo.jpeg" alt="CampusKit Logo" class="logo">
+                <h1 class="company-name">CampusKit</h1>
+              </div>
+
+              <nav class="navbar">
+                <ul class="nav-links"
+                <li><a href="index.html" class="active"> Home</a></li>
+                <li><a href="products.html" > products</a></li>
+                <li><a href="aboutus.html" > About Us</a></li>
+                <li><a href="contactus.html" > Contact Us</a></li>
+              </ul>
+              </nav>
+              </header>
+            <section class="content-section">
+                <h2>Contact Us</h2>
+                <form>
+
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                  
+                    <label for="city">City:</label>
+                    <select id="city" name="city">
+                      <option value="muscat">Muscat</option>
+                      <option value="salalah">Salalah</option>
+                      <option value="sohar">Sohar</option>
+                      <option value="nizwa">Nizwa</option>
+                    </select>
+                  
+                    <p>Gender:</p>
+                    <label><input type="radio" name="gender" value="male"> Male</label>
+                    <label><input type="radio" name="gender" value="female"> Female</label>
+                  
+                    <p>Issues:</p>
+                    <label><input type="checkbox" name="issue" value="delivery"> Delivery</label>
+                    <label><input type="checkbox" name="issue" value="product"> Product Quality</label>
+                    <label><input type="checkbox" name="issue" value="payment"> Payment</label>
+                  
+                    <button type="submit">Submit</button>
+                  
+                  </form>
+            </section>
+        </main>
+        <Footer class="site-footer">
+            <p>&copy; 2026 CampusKit. All rights reserved.</p>
+            <p id="current-date"></p>
+            
+        </Footer>
+    </body>
+</html>

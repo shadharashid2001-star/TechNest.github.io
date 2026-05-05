@@ -1,0 +1,32 @@
+[
+    {
+      "name": "Study Notebook",
+      "price": "5 OMR",
+      "description": "High-quality notebook for students",
+      "image": "images/notebook.jpg"
+    },
+    {
+      "name": "Desk Lamp",
+      "price": "8 OMR",
+      "description": "LED lamp perfect for night studying",
+      "image": "images/lamp.jpg"
+    },
+    {
+      "name": "Backpack",
+      "price": "12 OMR",
+      "description": "Durable backpack for university use",
+      "image": "images/bag.jpg"
+    },
+    {
+      "name": "Laptop Stand",
+      "price": "10 OMR",
+      "description": "Ergonomic stand for better posture",
+      "image": "images/stand.jpg"
+    },
+    {
+      "name": "Wireless Mouse",
+      "price": "6 OMR",
+      "description": "Smooth and fast wireless mouse",
+      "image": "images/mouse.jpg"
+    }
+  ]
